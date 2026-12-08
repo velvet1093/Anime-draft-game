@@ -28,7 +28,7 @@ window.CATEGORIES = [
   { key: "dur",  label: "DURABILITY", short: "DUR" },
   { key: "iq",   label: "IQ",         short: "IQ"  },
   { key: "biq",  label: "BATTLE IQ",  short: "BIQ" },
-  { key: "abl",  label: "ABILITIES",   short: "ABL" },
+  { key: "abl",  label: "ABILITIES",  short: "ABL" },
   { key: "bum",  label: "BUM",        short: "BUM" },
   { key: "aura", label: "AURA",       short: "AUR" },
 ];

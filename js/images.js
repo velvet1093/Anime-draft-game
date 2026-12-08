@@ -106,7 +106,7 @@ window.CHARACTER_IMAGES = {
   "rengoku": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
   "revy": "https://s4.anilist.co/file/anilistcdn/character/large/b458-tlKqPcuR287U.png",
   "rimuru": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
-  "robin": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyucEEqt.png",
+  "robin": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
   "rocklee": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
   "rukia": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png",
   "saber": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png",

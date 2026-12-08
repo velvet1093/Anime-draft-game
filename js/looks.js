@@ -28,7 +28,8 @@ window.GENDER = {
       "zerotwo", "marin", "yor", "rem", "asuna", "fubuki", "esdeath", "albedo", "frieren", "saber",
       "asuka", "misaka", "annie",
       "maomao", "mai", "aqua", "kaguya", "violet", "akame", "emilia", "kurumi", "raphtalia", "uta",
-      "revy", "motoko", "lucy", "chisato"],
+      "revy", "motoko", "lucy", "chisato",
+      "fern", "lucyft", "chika", "gabi"],
   x: ["rimuru"],
 };
 
@@ -171,4 +172,14 @@ window.LOOKS = {
   guts:        [78,  70,  78,  95,  82,  60,  92,  40],
   griffith:    [99,  92,  99,  82,  95,  30,  99,  99],
   edward:      [86,  88,  90,  65,  88,  78,  88,  20],
+  // new additions
+  giyu:        [88,  85,  88,  78,  76,  42,  82,  45],
+  akaza:       [72,  78,  55,  92,  66,  28,  84,  88],
+  zenitsu:     [80,  84,  82,  60,  70,  32,  72,  70],
+  broly:       [42,  48,  60,  97,  40,  62,  76,  45],
+  cell:        [18,  26,   8,  72,  62,  30,  88,  85],
+  fern:        [92,  90,  92,  62,  76,  55,  88,  15],
+  lucyft:      [92,  90,  90,  80,  84,  76,  90,  30],
+  chika:       [95,  94,  92,  60,  88,  88,  96,  40],
+  gabi:        [84,  80,  84,  70,  55,  42,  58, 100],
 };

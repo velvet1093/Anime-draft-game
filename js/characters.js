@@ -232,4 +232,14 @@ window.CHARACTERS = [
   C("guts", "Guts", "Berserk", "The Black Swordsman",                                   [ 70,  62,  82,  55,  95,  40,  92,  15]),
   C("griffith", "Griffith", "Berserk", "The Falcon of Light",                           [ 55,  74,  48,  96,  95,  60,  96,  25]),
   C("edward", "Edward Elric", "Fullmetal Alchemist", "The Fullmetal Alchemist",         [ 40,  62,  45,  92,  88,  85,  55,  45], { search: "Edward Elric" }),
+  // ---- new additions ----
+  C("giyu", "Giyu Tomioka", "Demon Slayer", "The Water Hashira",                        [ 54,  82,  48,  72,  88,  68,  55,  50], { search: "Giyuu Tomioka", wiki: "Giyu Tomioka" }),
+  C("akaza", "Akaza", "Demon Slayer", "Upper Moon Three",                               [ 68,  86,  72,  58,  94,  80,  75,  30]),
+  C("zenitsu", "Zenitsu Agatsuma", "Demon Slayer", "Only Useful Asleep",                [ 56,  92,  42,  38,  72,  64,  60,  65], { search: "Zenitsu Agatsuma" }),
+  C("broly", "Broly", "Dragon Ball Super", "The Legendary Super Saiyan",                 [ 98,  94,  97,  18,  55,  82,  78,  30]),
+  C("cell", "Cell", "Dragon Ball Super", "The Perfect Lifeform",                         [ 90,  90,  88,  92,  85,  88,  85,  40]),
+  C("fern", "Fern", "Frieren", "The Apprentice Mage",                                   [ 14,  30,  15,  88,  85,  94,  55,  15], { search: "Fern", wiki: "Fern" }),
+  C("lucyft", "Lucy Heartfilia", "Fairy Tail", "The Celestial Mage",                     [ 24,  40,  34,  82,  70,  80,  45,  55]),
+  C("chika", "Chika Fujiwara", "Kaguya-sama: Love Is War", "The Chaotic Secretary",     [  6,  16,   8,  68,  15,   5,  60,  35], { search: "Chika Fujiwara" }),
+  C("gabi", "Gabi Braun", "Attack on Titan", "The Warrior Candidate",                    [ 36,  46,  30,  74,  78,  15,   8,  98], { search: "Gabi Braun" }),
 ];
